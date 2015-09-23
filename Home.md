@@ -6,5 +6,5 @@ Wir möchten diese Plattform nutzen, um verschiedene Dinge rund um Joomla.de zu 
 * TBD
 
 ### Redaktionelles
-* [News-Richtlinien]
+* [[News-Richtlinien]]
 * Textgestaltung
