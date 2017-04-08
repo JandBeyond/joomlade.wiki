@@ -3,7 +3,7 @@
 Wir möchten diese Plattform nutzen, um verschiedene Dinge rund um Joomla.de zu dokumentieren.
 
 ### Technisches
-* TBD
+* [[Youtube-Plugin-benutzen]]
 
 ### Redaktionelles
 * [[News-Richtlinien]]
