@@ -6,7 +6,7 @@ Wir möchten diese Plattform nutzen, um verschiedene Dinge rund um Joomla.de zu 
 * [[Youtube-Plugin-benutzen]]
 
 ### Dienstleister
-* []
+* [[Dienstleister Verzeichnis]]
 
 ### Redaktionelles
 * [[News-Richtlinien]]
